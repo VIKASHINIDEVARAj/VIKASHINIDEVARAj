@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Vikashini 👋</h1>
-<h3 align="center">Software Engineer | Full-Stack & Machine Learning</h3>
+
 
 <p align="center">
   Building scalable, offline-first applications and intelligent systems. Passionate about software architecture, robust databases, and clean code.
