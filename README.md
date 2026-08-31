@@ -1,47 +1,36 @@
-<h1 align="center">Hi, I'm Vikashini 👋</h1>
-
+<h-align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6,8&height=200&section=header&text=Hey%20there,%20I'm%20Vikashini%20!&fontSize=40&fontColor=ffffff&animation=fadeIn" />
+</h11>
 
 <p align="center">
-  Building scalable, offline-first applications and intelligent systems. Passionate about software architecture, robust databases, and clean code.
+  <a href="https://github.com/VIKASHINIDEVARAj">
+    <img src="https://komarev.com/ghpvc/?username=VIKASHINIDEVARAj&color=ff69b4&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
+  </a>
+  <a href="https://github.com/VIKASHINIDEVARAj?tab=followers">
+    <img src="https://img.shields.io/github/followers/VIKASHINIDEVARAj?color=ff69b4&style=flat-square&label=FOLLOWERS" alt="Followers" />
+  </a>
 </p>
 
 ---
 
-### ⚡ What I Do
-- 🏗️ **Architecting** robust backend systems and APIs (Node.js, Express, Java).
-- 📱 **Developing** cross-platform, offline-first mobile experiences (Flutter).
-- 🧠 **Integrating** predictive models using ensemble methods (XGBoost, LightGBM).
-- ☁️ **Researching** cloud environments and infrastructure security.
-
-### 🛠️ Technical Arsenal
-* **Languages:** Java, Python, JavaScript, Dart, C
-* **Frontend & Mobile:** React.js, Flutter
-* **Backend & Databases:** Node.js, Express.js, MongoDB
-* **Data Science:** XGBoost, CatBoost, Predictive Modeling
-* **Tools & Practices:** Git, GitHub, Postman, UI/UX Principles, QA Testing
+### 🚀 About Me
+* 💻 I'm a 3rd-year Computer Science student passionate about building cool web apps and software solutions.
+* 🧠 Currently sharpening my skills in **Data Structures & Algorithms (DSA)** and Machine Learning.
+* 🎯 My goal is to land an SDE role in a product-based company with a 9+ LPA package!
+* 🛠️ **Tech Stack:** Python, Java, JavaScript, React, Node.js, MongoDB, Flask.
 
 ---
 
-### 📊 GitHub Stats & Contributions
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=VIKASHINIDEVARAj&theme=react-dark&hide_border=true&area=true" alt="Contribution Graph" />
-</div>
-
-<br/>
-
-
-
----
-
-### 🚀 Key Engineering Projects
-* **Enterprise Conference Platform:** Full-stack MERN application focusing on seamless registration flow and secure data management.
-* **Arogya Sahayak (Telemedicine):** Engineered an offline-first mobile solution using Flutter to ensure continuous accessibility in low-connectivity zones.
-* **Guarantor (Warranty Management):** Designed end-to-end lifecycle tracking for consumer product warranties.
-* **Cloud Security Research:** Co-authored research analyzing cloud misconfigurations and mitigation strategies.
-
-### 📫 Connect With Me
-<p align="left">
-  <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="your-linkedin-link-here"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+### 📊 GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=VIKASHINIDEVARAj&show_icons=true&theme=tokyonight&hide_border=true" />
 </p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=VIKASHINIDEVARAj&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+### ⚡ Fun Fact
+> "Code it, break it, fix it, ship it!" 🚀
