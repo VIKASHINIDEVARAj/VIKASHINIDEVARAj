@@ -30,6 +30,11 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=VIKASHINIDEVARAj&theme=tokyonight&hide_border=true" />
 </p>
 
+### 🛠️ Tech Stack & Tools
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,java,js,react,nodejs,mongodb,flask,git,github,vscode,html,css" />
+</p>
+
 ---
 
 ### ⚡ Fun Fact
