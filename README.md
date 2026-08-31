@@ -15,9 +15,8 @@
 
 ### 🚀 About Me
 * 💻 I'm a 3rd-year Computer Science student passionate about building cool web apps and software solutions.
-* 🧠 Currently sharpening my skills in **Data Structures & Algorithms (DSA)** and Machine Learning.
-* 🎯 My goal is to land an SDE role in a product-based company with a 9+ LPA package!
-* 🛠️ **Tech Stack:** Python, Java, JavaScript, React, Node.js, MongoDB, Flask.
+* 🧠 Currently sharpening my skills in **Data Structures & Algorithms (DSA)**.
+* 🛠️ **Tech Stack:** Python, Java, JavaScript, React, Node.js, MongoDB.
 
 ---
 
