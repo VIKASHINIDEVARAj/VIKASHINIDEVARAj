@@ -1,4 +1,4 @@
-<h-align="center">
+
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,3,6,8&height=200&section=header&text=Hey%20there,%20I'm%20Vikashini%20!&fontSize=40&fontColor=ffffff&animation=fadeIn" />
 </h11>
 
@@ -16,8 +16,7 @@
 ### 🚀 About Me
 * 💻 I'm a 3rd-year Computer Science student passionate about building cool web apps and software solutions.
 * 🧠 Currently sharpening my skills in **Data Structures & Algorithms (DSA)** and Machine Learning.
-* 🎯 My goal is to land an SDE role in a product-based company with a 9+ LPA package!
-* 🛠️ **Tech Stack:** Python, Java, JavaScript, React, Node.js, MongoDB, Flask.
+* 🛠️ **Tech Stack:** Python, Java, JavaScript, React, Node.js, MongoDB.
 
 ---
 
