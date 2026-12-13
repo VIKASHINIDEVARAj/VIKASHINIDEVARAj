@@ -57,9 +57,9 @@ Building clean backend architectures, full-stack web applications, and strong Da
 
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Conference Management & Digital Pass System** | Full-stack event registration platform with role-based access, QR code pass generation, and a live webcam admin gate scanner. | React, Vite, Tailwind CSS, Node.js, Express, MongoDB | [Live Demo](https://conference-reg.vercel.app/) |
-| **Personal Task Manager (JDBC + MySQL)** | Console task manager built with a 3-layer architecture, DAO design pattern, Singleton DB connection, `PreparedStatement`, and custom exceptions. | Java 21, JDBC, MySQL | [Source Code](https://github.com/VIKASHINIDEVARAj/(https://github.com/VIKASHINIDEVARAj/TO-DO-MANAGER.git)) |
-| **FilmFind** | Interactive movie search and discovery web app that fetches and displays dynamic film details in a responsive UI. | JavaScript, React, REST APIs, CSS3 | [Source Code](https://github.com/VIKASHINIDEVARAj/(https://github.com/VIKASHINIDEVARAj/FILMFIND.git)) |
+| **Conference Management & Digital Pass System** | Full-stack event registration platform with role-based access, QR code pass generation, and a live webcam admin gate scanner. | React, Vite, Tailwind CSS, Node.js, Express, MongoDB
+| **Personal Task Manager (JDBC + MySQL)** | Console task manager built with a 3-layer architecture, DAO design pattern, Singleton DB connection, `PreparedStatement`, and custom exceptions. | Java 21, JDBC, MySQL | [Source Code](https://github.com/VIKASHINIDEVARAj) |
+| **FilmFind** | Interactive movie search and discovery web app that fetches and displays dynamic film details in a responsive UI. | JavaScript, React, REST APIs, CSS3 | [Source Code](https://github.com/VIKASHINIDEVARAj) |
 
 ---
 
