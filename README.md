@@ -7,7 +7,7 @@
 Building clean backend architectures, full-stack web applications, and strong Data Structures & Algorithms fundamentals.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Vikashini27)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/(https://github.com/VIKASHINIDEVARAj))
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VIKASHINIDEVARAj))
 [![Gmail](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vikashinidevaraj27@gmail.com)
 
 </div>
